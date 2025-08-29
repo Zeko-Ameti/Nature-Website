@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature Website</title>
+    <link rel="stylesheet" href="index.css">   
+ </head>
+<body>
+  <header>
+  <div class="logo">EcoVision</div>
+  <nav class="nav">
+    <ul>
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h1>Welcome to EcoVision</h1>
+    <p>Preserve Nature, Embrace Sustainability</p>
+    <a href="#projects" class="btn">Explore Projects</a>
+  </div>
+</section>
+
+<!-- About Section -->
+<section class="about" id="about">
+  <h2>About Us</h2>
+  <p>
+    At EcoVision, we strive to create innovative projects that support
+    environmental conservation and promote green living. Our goal is to inspire
+    individuals and organizations to take small steps towards a sustainable
+    future.
+  </p>
+</section>
+
+<!-- Projects Section -->
+<section class="projects" id="projects">
+  <h2>Our Projects</h2>
+  <div class="project-grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" alt="Forest">
+      <div class="card-content">
+        <h3>Forest Preservation</h3>
+        <p>Helping protect endangered forests worldwide.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6" alt="Ocean">
+      <div class="card-content">
+        <h3>Clean Oceans</h3>
+        <p>Cleaning oceans and saving marine life for future generations.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e" alt="Mountains">
+      <div class="card-content">
+        <h3>Green Mountains</h3>
+        <p>Maintaining biodiversity in high-altitude regions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<footer id="contact">
+  <div class="footer-container">
+    <h2>Contact Us</h2>
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="4" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    
+    <p>&copy; 2025 EcoVision. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+    const hamburger = document.querySelector('.hamburger');
+const navMenu = document.querySelector('.nav ul');
+
+hamburger.addEventListener('click', () => {
+  navMenu.classList.toggle('active');
+  hamburger.classList.toggle('active');
+});
+
+</script>
+</body>
+</html>
